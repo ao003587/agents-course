@@ -1,0 +1,14 @@
+# Секрети (ніколи не потрапляють у Git!)
+.env
+.env.*
+!.env.example
+
+# Віртуальне середовище Python
+.venv/
+venv/
+
+# Службові файли Python та IDE
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
